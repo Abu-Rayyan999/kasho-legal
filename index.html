@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — توب كاشو | TOP KASHO Privacy Policy</title>
+<meta name="description" content="سياسة الخصوصية لتطبيق توب كاشو (TOP KASHO) لأندرويد: إيه البيانات اللي بنجمعها، بنستخدمها في إيه، مين بنشاركها معاه، وإزاي تحذف حسابك. Privacy Policy for the TOP KASHO Android app.">
+<meta name="theme-color" content="#081426">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="سياسة الخصوصية — توب كاشو TOP KASHO">
+<meta property="og:description" content="إيه البيانات اللي بنجمعها، وإزاي بنستخدمها، وإزاي تحذف حسابك وبياناتك.">
+
+<style>
+  :root{
+    --navy-950:#050c18;
+    --navy-900:#081426;
+    --navy-800:#0c1e36;
+    --navy-700:#122a48;
+    --gold:#d7b25f;
+    --gold-2:#f2d792;
+    --text:#e8eef9;
+    --muted:#9fb0c9;
+    --line:rgba(215,178,95,.22);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,"Noto Sans Arabic",Tahoma,sans-serif;
+    color:var(--text);
+    background:
+      radial-gradient(900px 480px at 50% -8%, rgba(215,178,95,.16), transparent 65%),
+      radial-gradient(760px 420px at 100% 100%, rgba(18,42,72,.8), transparent 70%),
+      linear-gradient(180deg,#050c18 0%,#081426 45%,#050c18 100%);
+    background-attachment:fixed;
+    line-height:1.9;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{width:min(880px,100% - 32px);margin-inline:auto}
+  a{color:var(--gold-2)}
+  a:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+  /* nav */
+  .nav{position:sticky;top:0;z-index:20;background:rgba(5,12,24,.8);border-bottom:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+  .nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:9px 0;overflow-x:auto;scrollbar-width:none}
+  .nav ul::-webkit-scrollbar{display:none}
+  .nav a{white-space:nowrap;font-size:12.5px;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:999px;border:1px solid transparent;transition:color .2s,border-color .2s}
+  .nav a:hover,.nav a:focus-visible{color:var(--gold-2);border-color:var(--line)}
+  .nav a.en-link{color:var(--gold-2)}
+
+  /* hero */
+  .hero{padding:clamp(30px,6vw,58px) 0 clamp(6px,2vw,14px);text-align:center}
+  .mark{width:66px;height:66px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;font-weight:800;letter-spacing:.06em;font-size:20px;color:#0b1a30;
+    background:linear-gradient(160deg,#f7e6b6,#d7b25f 55%,#a8832f);
+    box-shadow:0 10px 30px -10px rgba(215,178,95,.65),inset 0 1px 0 rgba(255,255,255,.6);}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.16em;color:var(--gold-2);border:1px solid var(--line);border-radius:999px;padding:6px 15px;background:rgba(215,178,95,.06)}
+  h1{font-size:clamp(27px,7vw,44px);line-height:1.3;margin:18px 0 10px;
+    background:linear-gradient(180deg,#fdf6e3,#d7b25f 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);font-size:clamp(14px,3.5vw,17px);margin:0 auto;max-width:38em}
+  .meta{margin:20px 0 0;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;font-size:12.5px;color:var(--muted)}
+  .meta span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:rgba(255,255,255,.02)}
+
+  .divider{display:flex;align-items:center;gap:14px;margin:28px 0 24px}
+  .divider::before,.divider::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+  .diamond{width:8px;height:8px;transform:rotate(45deg);background:var(--gold);box-shadow:0 0 12px rgba(215,178,95,.7);flex:0 0 auto}
+
+  /* cards */
+  .card{background:linear-gradient(180deg,rgba(18,42,72,.62),rgba(8,20,38,.62));border:1px solid var(--line);border-radius:20px;padding:clamp(17px,4.4vw,30px);margin:0 0 16px;box-shadow:0 22px 48px -34px rgba(0,0,0,.95)}
+  .card.lead{border-color:rgba(215,178,95,.38)}
+  h2{font-size:clamp(18px,4.5vw,23px);margin:0 0 14px;display:flex;align-items:center;gap:12px;line-height:1.45;font-weight:700}
+  .num{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;border:1px solid rgba(215,178,95,.45);color:var(--gold-2);font-size:13.5px;background:rgba(215,178,95,.08);font-weight:600}
+  h3{font-size:clamp(15px,3.8vw,16.5px);margin:22px 0 6px;color:var(--gold-2);font-weight:700}
+  h3:first-of-type{margin-top:6px}
+  p{margin:0 0 12px}
+  p:last-child{margin-bottom:0}
+  ul.clean{list-style:none;padding:0;margin:0 0 12px}
+  ul.clean:last-child{margin-bottom:0}
+  ul.clean li{position:relative;padding-inline-start:22px;margin:0 0 9px}
+  ul.clean li::before{content:"";position:absolute;inset-inline-start:2px;top:.78em;width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px rgba(215,178,95,.75)}
+  ul.clean li:last-child{margin-bottom:0}
+  strong{color:#fff;font-weight:600}
+
+  /* summary tiles */
+  .grid{display:grid;grid-template-columns:1fr;gap:11px}
+  .tile{border:1px solid rgba(215,178,95,.16);border-radius:15px;padding:14px 16px;background:rgba(215,178,95,.04)}
+  .tile b{display:block;color:var(--gold-2);font-size:14px;margin-bottom:3px}
+  .tile span{color:var(--muted);font-size:14px;line-height:1.75}
+
+  /* deletion highlight */
+  .highlight{border-color:rgba(215,178,95,.5);background:linear-gradient(180deg,rgba(215,178,95,.13),rgba(8,20,38,.72))}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0 0 14px}
+  .steps li{counter-increment:s;position:relative;padding-inline-start:40px;margin:0 0 13px}
+  .steps li:last-child{margin-bottom:0}
+  .steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:.15em;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;color:#0b1a30;background:linear-gradient(180deg,#f7e6b6,#d7b25f);box-shadow:0 6px 16px -8px rgba(215,178,95,.9)}
+
+  .contact{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;border:1px dashed rgba(215,178,95,.42);border-radius:14px;padding:14px 16px;background:rgba(215,178,95,.05);margin-top:6px}
+  .contact a{color:var(--gold-2);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(215,178,95,.45);direction:ltr;unicode-bidi:embed}
+
+  .note{font-size:13.5px;color:var(--muted);border-inline-start:2px solid rgba(215,178,95,.45);padding-inline-start:12px;margin:14px 0 0}
+
+  /* english block */
+  .en{direction:ltr;text-align:left}
+  .en h1,.en h2,.en h3{text-align:left}
+  .en .num{direction:ltr}
+  .en .sub{margin-left:0}
+
+  .lang-head{text-align:center;padding:clamp(28px,6vw,52px) 0 6px}
+  .lang-head .badge{letter-spacing:.16em}
+
+  footer{padding:34px 0 46px;text-align:center;color:var(--muted);font-size:12.5px;line-height:1.9}
+  footer .sep{color:rgba(215,178,95,.55);margin:0 6px}
+
+  @media (min-width:640px){
+    .grid{grid-template-columns:1fr 1fr}
+  }
+  @media (min-width:760px){
+    body{font-size:16.5px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="فهرس الصفحة">
+  <div class="wrap">
+    <ul>
+      <li><a href="#summary">الملخص</a></li>
+      <li><a href="#data">البيانات</a></li>
+      <li><a href="#delete-ar">حذف الحساب</a></li>
+      <li><a class="en-link" href="#english">English</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero" id="top">
+    <div class="mark" aria-hidden="true">TK</div>
+    <div class="badge">توب كاشو · TOP KASHO</div>
+    <h1>سياسة الخصوصية</h1>
+    <p class="sub">إيه البيانات اللي بنجمعها، وبنستخدمها في إيه، ومين بيشوفها، وإزاي تمسحها في أي وقت.</p>
+    <div class="meta">
+      <span>آخر تحديث: 17 ديسمبر 2026</span>
+      <span>ينطبق على: تطبيق أندرويد</span>
+      <span>com.topkasho.app</span>
+    </div>
+  </header>
+
+  <div class="divider" aria-hidden="true"><i class="diamond"></i></div>
+
+  <section class="card lead" id="summary">
+    <h2><span class="num">★</span> الخلاصة في سطرين</h2>
+    <p>توب كاشو بيجمع أقل قدر ممكن من البيانات اللي محتاجها عشان الحساب واللعب أونلاين والعملات والمشتريات. إحنا مبنبيعش بياناتك، ومبنشاركهاش مع أي جهة لأغراض إعلانية، والتطبيق مبيعرضش إعلانات من شبكات إعلانية. وتقدر تطلب حذف حسابك وبياناتك في أي وقت بالإيميل.</p>
+    <div class="grid">
+      <div class="tile"><b>حسابك</b><span>الاسم والبريد والصورة ومعرّف الحساب — بس لو سجّلت بجوجل أو فيسبوك. تقدر تلعب كزائر من غير حساب.</span></div>
+      <div class="tile"><b>تقدّمك</b><span>نتايجك، عملاتك، هداياك، والغرف اللي بتلعب فيها.</span></div>
+      <div class="tile"><b>مشترياتك</b><span>بتتم عن طريق Google Play. إحنا مبنشوفش ومبنخزّنش بيانات كارتك.</span></div>
+      <div class="tile"><b>جهازك</b><span>نوع الجهاز ونظامه وإصدار التطبيق وسجلات الأعطال — عشان نصلّح المشاكل.</span></div>
+    </div>
+  </section>
+
+  <section class="card" id="who">
+    <h2><span class="num">١</span> مين المسؤول عن بياناتك</h2>
+    <p>توب كاشو (TOP KASHO) تطبيق ألعاب أندرويد بيتم تطويره ونشره بمعرفة <strong>Mohamed Nasser</strong>، مطوّر مستقل مقيم في مصر. هو المسؤول عن معالجة البيانات الموصوفة في الصفحة دي.</p>
+    <div class="contact">
+      <span>لأي سؤال أو طلب يخص الخصوصية:</span>
+      <a href="mailto:qynema@gmail.com">qynema@gmail.com</a>
+    </div>
+  </section>
+
+  <section class="card" id="scope">
+    <h2><span class="num">٢</span> نطاق السياسة</h2>
+    <p>السياسة دي بتغطي تطبيق توب كاشو على أندرويد (com.topkasho.app) وكل اللي جواه: إنشاء الحساب، اللعب أونلاين، العملات، الهدايا، والمتجر. مش بتغطي أي موقع أو تطبيق تاني بتوصله من برّه التطبيق، زي Google Play أو فيسبوك، وليهم سياسات خاصة بيهم.</p>
+  </section>
+
+  <section class="card" id="data">
+    <h2><span class="num">٣</span> البيانات اللي بنجمعها</h2>
+    <p>بنجمع نوعين: بيانات بتدّيها لنا بنفسك، وبيانات بتتجمع تلقائيًا لما تستخدم التطبيق.</p>
+
+    <h3>٣.١ بيانات الحساب</h3>
+    <p>لو سجّلت الدخول بحساب جوجل أو فيسبوك، بنستلم من مزود الخدمة: <strong>الاسم الظاهر، البريد الإلكتروني، صورة الحساب، ومعرّف الحساب</strong> (Google ID أو Facebook ID). إحنا مبنشوفش ومبنخزّنش كلمة السر بتاعتك.</p>
+
+    <h3>٣.٢ اللعب كزائر</h3>
+    <p>تقدر تفتح التطبيق وتلعب من غير حساب (ضد الكمبيوتر أو على شبكة محلية). في الحالة دي تقدّمك بيتحفظ على جهازك، ومفيش بيانات حساب بتترفع لسيرفراتنا.</p>
+
+    <h3>٣.٣ بيانات اللعب</h3>
+    <ul class="clean">
+      <li>رصيد العملات، والهدايا اللي بتبعتها أو بتستقبلها، والمشتريات اللي جوّه اللعبة.</li>
+      <li>نتايج الماتشات، والعضويات في الغرف، وحالة الاتصال (أونلاين/أوفلاين).</li>
+      <li>اسمك الظاهر وصورتك الشخصية، لأن اللاعبين اللي معاك في نفس الغرفة بيشوفوهم.</li>
+      <li>قايمة الأصدقاء والطلبات.</li>
+    </ul>
+
+    <h3>٣.٤ المشتريات</h3>
+    <p>المشتريات بتتم عن طريق <strong>Google Play</strong>، وهو اللي بيعالج الدفع. إحنا بنستقبل من جوجل تأكيد العملية ومعرّف الطلب والمنتج عشان نضيف العملات أو الهدايا لحسابك ونمنع الغش. <strong>إحنا مبنشوفش ومبنخزّنش رقم الكارت أو بيانات الدفع بتاعتك.</strong></p>
+
+    <h3>٣.٥ بيانات تقنية</h3>
+    <p>نوع الجهاز، إصدار أندرويد، إصدار التطبيق، لغة الجهاز، عنوان IP، معرّفات جلسة عشوائية، وسجلات الأعطال والأداء. بنستخدمها لتشغيل الخدمة وأمانها وإصلاح المشاكل.</p>
+
+    <h3>٣.٦ الأذونات اللي بيطلبها التطبيق</h3>
+    <ul class="clean">
+      <li><strong>الإنترنت:</strong> لتسجيل الدخول واللعب أونلاين والمتجر.</li>
+      <li><strong>الواي فاي والبلوتوث:</strong> للعب المحلي مع اللي جنبك من غير إنترنت.</li>
+      <li><strong>الصور والكاميرا:</strong> بس لو اخترت ترفع صورة شخصية من معرض صورك أو تصوّرها.</li>
+      <li><strong>الميكروفون:</strong> بس لو دخلت غرفة فيها صوت وفعّلته بنفسك.</li>
+    </ul>
+
+    <h3>٣.٧ اللي مبناخدهوش</h3>
+    <ul class="clean">
+      <li>جهات الاتصال والرسايل والسجل على جهازك.</li>
+      <li>معرّف الإعلانات، ومفيش تتبع ليك عبر تطبيقات تانية.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="use">
+    <h2><span class="num">٤</span> بنستخدم البيانات في إيه</h2>
+    <ul class="clean">
+      <li>إنشاء حسابك وتسجيل الدخول والحفاظ عليه.</li>
+      <li>حفظ تقدّمك وعملاتك وهداياك ومزامنتهم على أجهزتك.</li>
+      <li>تشغيل اللعب أونلاين: الغرف، الدعوات، النتايج، والأصدقاء.</li>
+      <li>تأكيد مشتريات Google Play وإضافة اللي اشتريته لحسابك.</li>
+      <li>منع الغش والتلاعب وحماية اللاعبين وأمان الخدمة.</li>
+      <li>إصلاح الأعطال وتحسين الأداء واستقرار التطبيق.</li>
+      <li>الرد على رسايل الدعم والطلبات بتاعتك.</li>
+      <li>الالتزام بأي قانون أو طلب رسمي واجب علينا.</li>
+    </ul>
+    <p class="note">مبنستخدمش بياناتك في إعلانات، ومبنبيعش بياناتك، ومبنشاركهاش مع سماسرة بيانات.</p>
+  </section>
+
+  <section class="card" id="share">
+    <h2><span class="num">٥</span> مين بنشارك البيانات معاه</h2>
+    <ul class="clean">
+      <li><strong>Supabase:</strong> استضافة قاعدة البيانات وتسجيل الدخول. بيانات الحساب واللعب بتتخزن على سيرفراتهم.</li>
+      <li><strong>Google Play:</strong> لمعالجة المشتريات والمدفوعات جوّه التطبيق.</li>
+      <li><strong>Google وMeta (فيسبوك):</strong> لتسجيل الدخول بس، وبيقروا بيانات الحساب الأساسية اللي بتوافق عليها في شاشة الدخول.</li>
+      <li><strong>اللاعبين التانيين:</strong> اسمك الظاهر، صورتك، حالتك (أونلاين/أوفلاين)، نتايجك، والهدايا اللي بتبعتها — دي ظاهرة للي بتلعب معاهم في نفس الغرفة أو في قايمة الأصدقاء.</li>
+      <li><strong>الجهات القانونية:</strong> بس لو القانون بيلزمنا، أو لحماية حقوقنا وأمان اللاعبين.</li>
+    </ul>
+    <p class="note">مفيش بيع بيانات، ومفيش مشاركة مع شبكات إعلانية أو سماسرة بيانات.</p>
+  </section>
+
+  <section class="card" id="storage">
+    <h2><span class="num">٦</span> فين بياناتك بتتخزن</h2>
+    <p>بيانات الحساب واللعب بتتخزن على منصة Supabase في <strong>مراكز بيانات داخل الاتحاد الأوروبي</strong>. لو انت في مصر أو في أي بلد تاني، ده معناه إن بياناتك بتتنقل وتتخزن برّه بلدك، وده بيحصل بموجب الضمانات التعاقدية اللي بيوفرها مزود الاستضافة. البيانات بتتنقل مشفّرة عبر HTTPS.</p>
+  </section>
+
+  <section class="card" id="retention">
+    <h2><span class="num">٧</span> قد إيه بنحتفظ بالبيانات</h2>
+    <ul class="clean">
+      <li><strong>بيانات الحساب واللعب:</strong> طول ما حسابك شغال، وبعدين بتتمسح خلال ٣٠ يوم من طلب الحذف (الفترة دي بتغطي النسخ الاحتياطية والرجوع بالغلط).</li>
+      <li><strong>سجلات المشتريات:</strong> بنحتفظ بيها للمدة اللي القانون بيفرضها علينا في المحاسبة والضرايب، وبيتم فصلها عن أي بيانات تحدد هويتك.</li>
+      <li><strong>سجلات الأعطال والبيانات التقنية:</strong> مدة أقصاها ٩٠ يوم.</li>
+      <li><strong>تقدّم الزائر:</strong> على جهازك بس، وبيتشال لما تمسح التطبيق أو بياناته.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="security">
+    <h2><span class="num">٨</span> أمان البيانات</h2>
+    <p>بنستخدم التشفير أثناء النقل (HTTPS/TLS)، والوصول لبيانات اللاعبين محدود على الخدمات والأنظمة اللي محتاجة الوصول ده. زي أي خدمة على الإنترنت، مفيش نظام آمن بنسبة ١٠٠٪، بس بناخد إجراءات معقولة لحماية بياناتك ونراجعها باستمرار.</p>
+  </section>
+
+  <section class="card" id="children">
+    <h2><span class="num">٩</span> الأطفال</h2>
+    <p>التطبيق مش موجّه لأطفال أقل من ١٣ سنة، ومبنقصدش نجمع بيانات منهم عن قصد. لو انت ولي أمر وعرفت إن طفلك وفّر بيانات من غير موافقتك، كلّمنا على qynema@gmail.com وهنمسح البيانات دي في أقرب وقت.</p>
+  </section>
+
+  <section class="card" id="rights">
+    <h2><span class="num">١٠</span> حقوقك</h2>
+    <p>في أي وقت تقدر:</p>
+    <ul class="clean">
+      <li>تطلب نسخة من البيانات اللي محفوظة عنك.</li>
+      <li>تصحح أي بيانات غلط في حسابك.</li>
+      <li>تحذف حسابك وبياناتك (التفاصيل في القسم اللي بعده).</li>
+      <li>تسحب موافقتك على أي معالجة اختيارية، زي رفع صورة شخصية.</li>
+      <li>تعترض على معالجة معينة، أو تطلب تقييدها.</li>
+      <li>تشتكي للجهة المختصة، ودي في مصر هي الجهة المسؤولة عن تنفيذ قانون حماية البيانات الشخصية رقم ١٥١ لسنة ٢٠٢٠.</li>
+    </ul>
+    <p>هنرد على أي طلب من دي خلال ٣٠ يوم من وصوله.</p>
+  </section>
+
+  <section class="card highlight" id="delete-ar">
+    <h2><span class="num">١١</span> حذف الحساب والبيانات</h2>
+    <p>تقدر تحذف حسابك وكل بياناتك في أي وقت، بالإيميل:</p>
+    <ol class="steps">
+      <li>ابعت إيميل من نفس العنوان اللي سجّلت بيه على <strong>qynema@gmail.com</strong>.</li>
+      <li>اكتب في العنوان: <strong>«حذف حساب — توب كاشو»</strong>، واذكر اسمك في اللعبة أو معرّف حسابك.</li>
+      <li>هنأكد استلام الطلب وهننفّذه خلال ٣٠ يوم كحد أقصى.</li>
+    </ol>
+    <h3>إيه اللي بيتحذف</h3>
+    <p>بيانات الحساب، وتقدّم اللعب، والعملات والهدايا، وسجل الماتشات، والصورة الشخصية، وقايمة الأصدقاء.</p>
+    <h3>إيه اللي بيفضل</h3>
+    <p>سجلات المشتريات اللي القانون بيفرض علينا الاحتفاظ بيها (من غير بيانات تحدد هويتك)، وسجلات أمنية مجهولة الهوية بنحتفظ بيها لمنع إساءة الاستخدام.</p>
+    <p class="note">لو حذفت الحساب، العملات والهدايا اللي فيه بتتمسح معاه ومش بترجع، ومش بنقدر نرجّع حساب محذوف.</p>
+  </section>
+
+  <section class="card" id="ads">
+    <h2><span class="num">١٢</span> الإعلانات والتتبع</h2>
+    <p>التطبيق مش بيعرض إعلانات من شبكات إعلانية، ومش بيبيع بياناتك ولا بيشاركها مع أي جهة لأغراض إعلانية. لو ده اتغير في المستقبل، الصفحة دي هتتحدّث قبلها وهنبلّغك جوه التطبيق.</p>
+  </section>
+
+  <section class="card" id="changes">
+    <h2><span class="num">١٣</span> التغييرات على السياسة</h2>
+    <p>لو غيّرنا حاجة في الصفحة دي، هنحدّث تاريخ «آخر تحديث» اللي فوق. ولو التغيير بيأثر بشكل جوهري على اللي بنجمعه أو على حقوقك، هنبلّغك جوه التطبيق أو بالإيميل قبل ما يسري.</p>
+  </section>
+
+  <section class="card" id="contact-ar">
+    <h2><span class="num">١٤</span> التواصل معانا</h2>
+    <p>لأي سؤال عن الخصوصية، أو طلب يخص بياناتك، أو شكوى:</p>
+    <div class="contact">
+      <span>البريد الإلكتروني:</span>
+      <a href="mailto:qynema@gmail.com">qynema@gmail.com</a>
+    </div>
+    <p style="margin-top:14px">المطوّر: Mohamed Nasser — مصر. بنرد على طلبات الخصوصية خلال ٣٠ يوم من استلامها.</p>
+  </section>
+
+  <div class="divider" aria-hidden="true"><i class="diamond"></i></div>
+
+  <div class="lang-head" id="english" dir="ltr" lang="en">
+    <div class="badge">ENGLISH</div>
+    <h1 style="font-size:clamp(24px,6vw,38px)">Privacy Policy</h1>
+    <p class="sub">What we collect, why we collect it, who sees it, and how to delete it.</p>
+    <div class="meta">
+      <span>Last updated: 17 December 2026</span>
+      <span>Applies to: Android app</span>
+      <span>com.topkasho.app</span>
+    </div>
+  </div>
+
+  <div class="divider" aria-hidden="true"><i class="diamond"></i></div>
+
+  <div class="en">
+
+    <section class="card lead" id="summary-en">
+      <h2><span class="num">★</span> The short version</h2>
+      <p>TOP KASHO collects only the data it needs to run accounts, online play, coins and purchases. We do not sell your data, we do not share it for advertising, and the app shows no ads from advertising networks. You can ask us to delete your account and data at any time by email.</p>
+      <div class="grid">
+        <div class="tile"><b>Your account</b><span>Name, email, photo and account ID, only if you sign in with Google or Facebook. You can play as a guest without an account.</span></div>
+        <div class="tile"><b>Your progress</b><span>Results, coins, gifts, and the rooms you play in.</span></div>
+        <div class="tile"><b>Your purchases</b><span>Handled by Google Play. We never see or store your card details.</span></div>
+        <div class="tile"><b>Your device</b><span>Device model, OS and app version, crash logs, so we can fix problems.</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="who-en">
+      <h2><span class="num">1</span> Who is responsible for your data</h2>
+      <p>TOP KASHO is an Android games app developed and published by <strong>Mohamed Nasser</strong>, an independent developer based in Egypt. He is the data controller for the processing described on this page.</p>
+      <div class="contact">
+        <span>For any privacy question or request:</span>
+        <a href="mailto:qynema@gmail.com">qynema@gmail.com</a>
+      </div>
+    </section>
+
+    <section class="card" id="scope-en">
+      <h2><span class="num">2</span> Scope</h2>
+      <p>This policy covers the TOP KASHO Android app (com.topkasho.app) and everything inside it: account creation, online play, coins, gifts and the store. It does not cover third-party sites or apps you reach from outside the app, such as Google Play or Facebook, which have their own policies.</p>
+    </section>
+
+    <section class="card" id="data-en">
+      <h2><span class="num">3</span> What we collect</h2>
+      <p>We collect two kinds of data: information you give us directly, and information collected automatically when you use the app.</p>
+
+      <h3>3.1 Account data</h3>
+      <p>If you sign in with Google or Facebook, we receive from that provider: <strong>your display name, email address, profile photo, and account ID</strong> (Google ID or Facebook ID). We never see or store your password.</p>
+
+      <h3>3.2 Guest play</h3>
+      <p>You can open the app and play without an account (against the computer or on a local network). In that case your progress is stored on your device and no account data is uploaded to our servers.</p>
+
+      <h3>3.3 Gameplay data</h3>
+      <ul class="clean">
+        <li>Coin balance, gifts you send or receive, and in-game purchases.</li>
+        <li>Match results, room memberships, and online status.</li>
+        <li>Your display name and profile picture, because players in your room and your friends can see them.</li>
+        <li>Your friends list and friend requests.</li>
+      </ul>
+
+      <h3>3.4 Purchases</h3>
+      <p>Purchases are processed by <strong>Google Play</strong>, which handles payment. We receive a confirmation, an order ID and a product ID so we can credit your coins or gifts and prevent fraud. <strong>We never see or store your card number or payment details.</strong></p>
+
+      <h3>3.5 Technical data</h3>
+      <p>Device model, Android version, app version, device language, IP address, random session identifiers, and crash and performance logs. We use these to run and secure the service and to fix problems.</p>
+
+      <h3>3.6 Permissions the app requests</h3>
+      <ul class="clean">
+        <li><strong>Internet:</strong> for sign-in, online play and the store.</li>
+        <li><strong>Wi-Fi and Bluetooth:</strong> for local play with people next to you, without internet.</li>
+        <li><strong>Photos and camera:</strong> only if you choose to upload a profile picture from your gallery or take one.</li>
+        <li><strong>Microphone:</strong> only if you join a voice room and turn it on yourself.</li>
+      </ul>
+
+      <h3>3.7 What we do not collect</h3>
+      <ul class="clean">
+        <li>Contacts, messages or call history on your device.</li>
+        <li>Advertising identifiers, and no tracking across other apps.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="use-en">
+      <h2><span class="num">4</span> How we use your data</h2>
+      <ul class="clean">
+        <li>To create and maintain your account and sign you in.</li>
+        <li>To save and sync your progress, coins and gifts across your devices.</li>
+        <li>To run online play: rooms, invites, results and friends.</li>
+        <li>To confirm Google Play purchases and credit what you bought.</li>
+        <li>To prevent cheating and abuse and keep the service secure.</li>
+        <li>To fix crashes and improve performance and stability.</li>
+        <li>To answer your support messages and requests.</li>
+        <li>To meet legal obligations and valid official requests.</li>
+      </ul>
+      <p class="note">We do not use your data for advertising, we do not sell it, and we do not share it with data brokers.</p>
+    </section>
+
+    <section class="card" id="share-en">
+      <h2><span class="num">5</span> Who we share data with</h2>
+      <ul class="clean">
+        <li><strong>Supabase:</strong> database hosting and authentication. Account and gameplay data are stored on their servers.</li>
+        <li><strong>Google Play:</strong> to process in-app purchases and payments.</li>
+        <li><strong>Google and Meta (Facebook):</strong> for sign-in only; they receive the basic account data you approve on the sign-in screen.</li>
+        <li><strong>Other players:</strong> your display name, photo, online status, results and the gifts you send are visible to players in your room and to your friends.</li>
+        <li><strong>Authorities:</strong> only where the law requires it, or to protect our rights and the safety of players.</li>
+      </ul>
+      <p class="note">No sale of data, and no sharing with ad networks or data brokers.</p>
+    </section>
+
+    <section class="card" id="storage-en">
+      <h2><span class="num">6</span> Where your data is stored</h2>
+      <p>Account and gameplay data are stored on Supabase infrastructure in <strong>data centres in the European Union</strong>. If you are in Egypt or elsewhere, this means your data is transferred to and stored outside your country, under the contractual safeguards provided by our hosting provider. Data is transferred over encrypted HTTPS connections.</p>
+    </section>
+
+    <section class="card" id="retention-en">
+      <h2><span class="num">7</span> How long we keep it</h2>
+      <ul class="clean">
+        <li><strong>Account and gameplay data:</strong> while your account is active, then deleted within 30 days of a deletion request (this window covers backups and accidental deletions).</li>
+        <li><strong>Purchase records:</strong> kept for as long as accounting and tax law requires, separated from any data that identifies you.</li>
+        <li><strong>Crash and technical logs:</strong> up to 90 days.</li>
+        <li><strong>Guest progress:</strong> on your device only, removed when you uninstall the app or clear its data.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="security-en">
+      <h2><span class="num">8</span> Security</h2>
+      <p>We use encryption in transit (HTTPS/TLS), and access to player data is limited to the services and systems that need it. As with any internet service, no system is 100% secure, but we take reasonable measures to protect your data and review them regularly.</p>
+    </section>
+
+    <section class="card" id="children-en">
+      <h2><span class="num">9</span> Children</h2>
+      <p>The app is not directed to children under 13, and we do not knowingly collect their data. If you are a parent or guardian and believe a child has provided data without your consent, email us at qynema@gmail.com and we will delete it as soon as possible.</p>
+    </section>
+
+    <section class="card" id="rights-en">
+      <h2><span class="num">10</span> Your rights</h2>
+      <p>At any time you can:</p>
+      <ul class="clean">
+        <li>Request a copy of the data we hold about you.</li>
+        <li>Correct inaccurate data in your account.</li>
+        <li>Delete your account and data (see the next section).</li>
+        <li>Withdraw consent for optional processing, such as uploading a profile picture.</li>
+        <li>Object to or request restriction of certain processing.</li>
+        <li>Complain to the competent authority, which in Egypt is the body responsible for enforcing Personal Data Protection Law No. 151 of 2020.</li>
+      </ul>
+      <p>We respond to any of these requests within 30 days of receiving it.</p>
+    </section>
+
+    <section class="card highlight" id="delete">
+      <h2><span class="num">11</span> Deleting your account and data</h2>
+      <p>You can delete your account and all your data at any time, by email:</p>
+      <ol class="steps">
+        <li>Email <strong>qynema@gmail.com</strong> from the address linked to your account.</li>
+        <li>Use the subject <strong>"Delete account — TOP KASHO"</strong> and include your in-game name or account ID.</li>
+        <li>We confirm receipt and complete the deletion within 30 days at most.</li>
+      </ol>
+      <h3>What is deleted</h3>
+      <p>Your account data, game progress, coins and gifts, match history, profile picture and friends list.</p>
+      <h3>What is kept</h3>
+      <p>Purchase records that accounting and tax law requires us to keep (with no data identifying you), and anonymous security logs kept to prevent abuse.</p>
+      <p class="note">Deleting your account also deletes your coins and gifts with it, with no refund, and a deleted account cannot be restored.</p>
+    </section>
+
+    <section class="card" id="ads-en">
+      <h2><span class="num">12</span> Ads and tracking</h2>
+      <p>The app does not show ads from advertising networks, and it does not sell your data or share it with anyone for advertising. If that changes, this page will be updated first and we will tell you in the app.</p>
+    </section>
+
+    <section class="card" id="changes-en">
+      <h2><span class="num">13</span> Changes to this policy</h2>
+      <p>If anything on this page changes, we update the "Last updated" date above. If the change materially affects what we collect or your rights, we will tell you in the app or by email before it takes effect.</p>
+    </section>
+
+    <section class="card" id="contact-en">
+      <h2><span class="num">14</span> Contact us</h2>
+      <p>For any privacy question, request about your data, or complaint:</p>
+      <div class="contact">
+        <span>Email:</span>
+        <a href="mailto:qynema@gmail.com">qynema@gmail.com</a>
+      </div>
+      <p style="margin-top:14px">Developer: Mohamed Nasser — Egypt. We respond to privacy requests within 30 days of receiving them.</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <div>توب كاشو · TOP KASHO <span class="sep">•</span> سياسة الخصوصية · Privacy Policy</div>
+    <div>آخر تحديث 17 ديسمبر 2026 <span class="sep">•</span> Last updated 17 December 2026</div>
+  </footer>
+
+</div>
+</body>
+</html>
