@@ -203,7 +203,7 @@
       <li>رسايل الشات اللي بتبعتها في الغرف، مربوطة بمعرّف اللاعب واسمك الظاهر، وبتظهر لباقي اللاعبين اللي في نفس الغرفة.</li>
       <li>بروفايلك على السيرفر: معرّف اللاعب واسمك الظاهر، عشان الغرف تعرض اسمك للباقي.</li>
     </ul>
-    <p class="note">رسايل الشات مش رسايل خاصة: أي حد في نفس الغرفة بيشوفها. الصوت في الغرف الصوتية بيتمرر للاعبين اللي في الغرفة وقت الكلام بس، ومش بيتسجل عندنا ولا بيتخزن. في الغرف الأونلاين الصوت بيمر على سيرفرنا الخاص — مفيش مزوّد صوت خارجي بياخده — ومش مشفّر من طرف لطرف.</p>
+    <p class="note">رسايل الشات مش رسايل خاصة: أي حد في نفس الغرفة بيشوفها. الصوت في الغرف الصوتية بيتمرر للاعبين اللي في الغرفة وقت الكلام بس، ومش بيتسجل عندنا ولا بيتخزن. الصوت في الغرف الصوتية بيتنقل عن طريق <strong>Agora</strong> كمزوّد لخدمة الصوت، ومش مشفّر من طرف لطرف، ومش بيتسجل ولا بيتخزن عندنا.</p>
 
     <h3>٣.٤ المشتريات</h3>
     <p>المشتريات بتتم عن طريق <strong>Google Play</strong>، وهو اللي بيعالج الدفع. إحنا بنستقبل من جوجل تأكيد العملية ومعرّف الطلب والمنتج عشان نضيف العملات أو الهدايا لحسابك ونمنع الغش. <strong>إحنا مبنشوفش ومبنخزّنش رقم الكارت أو بيانات الدفع بتاعتك.</strong></p>
@@ -215,7 +215,7 @@
     <ul class="clean">
       <li><strong>الإنترنت وحالة الشبكة:</strong> لتسجيل الدخول واللعب أونلاين والمتجر.</li>
       <li><strong>الواي فاي والأجهزة القريبة والبلوتوث:</strong> للعب المحلي مع اللي جنبك من غير إنترنت.</li>
-      <li><strong>الموقع:</strong> بيتطلب بس على إصدارات أندرويد القديمة (أقل من ١٣ للواي فاي، وأقل من ١٢ للبلوتوث)، لأن النظام بيفرضه عشان التطبيق يقدر يلاقي الأجهزة القريبة. التطبيق نفسه مش بيقرا موقعك ولا بيخزنه ولا بيستخدمه في أي حاجة تانية.</li>
+      <li><strong>الموقع:</strong> إذن واحد، وبيتطلب بس على أندرويد ١٢ وأقدم (API 32 أو أقل)، لأن النظام بيفرضه عشان التطبيق يقدر يلاقي أجهزة الواي فاي والبلوتوث القريبة. التطبيق نفسه مش بيقرا موقعك ولا بيخزنه ولا بيستخدمه في أي حاجة تانية.</li>
       <li><strong>الميكروفون:</strong> بس لو دخلت غرفة صوتية وضغطت تتكلم بنفسك.</li>
       <li><strong>الاهتزاز:</strong> ردّ فعل على اللعب.</li>
     </ul>
@@ -235,11 +235,11 @@
       <div class="row"><b>معرّفات الحساب</b><div class="kv"><i>بنجمعه</i><span>أيوه (Google ID أو Facebook ID أو معرّف اللاعب)</span><i>بنشاركه</i><span>لأ</span><i>اختياري</i><span>أيوه</span><i>مشفّر أثناء النقل</i><span>أيوه</span><i>الحذف</i><span>أيوه</span></div></div>
       <div class="row"><b>الصورة الشخصية</b><div class="kv"><i>بنجمعه</i><span>أيوه، بس لو رفعتها بنفسك</span><i>بنشاركه</i><span>لأ</span><i>اختياري</i><span>أيوه</span><i>مشفّر أثناء النقل</i><span>أيوه</span><i>الحذف</i><span>أيوه</span></div></div>
       <div class="row"><b>رسايل الشات في الغرف</b><div class="kv"><i>بنجمعه</i><span>أيوه، لو كتبت في شات غرفة</span><i>بنشاركه</i><span>لأ — بس اللاعبين في نفس الغرفة بيشوفوها</span><i>اختياري</i><span>أيوه — مش لازم تكتب</span><i>مشفّر أثناء النقل</i><span>أيوه</span><i>الحذف</i><span>أيوه (خلال ٣٠ يوم)</span></div></div>
-      <div class="row"><b>الصوت في الغرف الصوتية</b><div class="kv"><i>بنجمعه</i><span>بيتنقل وقت الكلام بس</span><i>بنشاركه</i><span>لأ — بيوصل للاعبين في نفس الغرفة</span><i>اختياري</i><span>أيوه — الميكروفون بمزاجك</span><i>مشفّر أثناء النقل</i><span>لأ — الصوت مش مشفّر من طرف لطرف</span><i>الحذف</i><span>مش بيتخزن أصلًا</span></div></div>
+      <div class="row"><b>الصوت في الغرف الصوتية</b><div class="kv"><i>بنجمعه</i><span>بيتنقل وقت الكلام بس</span><i>بنشاركه</i><span>لأ — بيتنقل عن طريق Agora كمزوّد الخدمة</span><i>اختياري</i><span>أيوه — الميكروفون بمزاجك</span><i>مشفّر أثناء النقل</i><span>لأ — الصوت مش مشفّر من طرف لطرف</span><i>الحذف</i><span>مش بيتخزن أصلًا</span></div></div>
       <div class="row"><b>نشاط اللعب</b><div class="kv"><i>بنجمعه</i><span>أيوه (نتايج، عملات، هدايا، أصدقاء)</span><i>بنشاركه</i><span>لأ</span><i>اختياري</i><span>لأ</span><i>مشفّر أثناء النقل</i><span>أيوه</span><i>الحذف</i><span>أيوه</span></div></div>
       <div class="row"><b>بيانات الجهاز والأعطال</b><div class="kv"><i>بنجمعه</i><span>أيوه (نوع الجهاز، إصدار أندرويد والتطبيق، IP، سجلات أعطال)</span><i>بنشاركه</i><span>لأ</span><i>اختياري</i><span>لأ</span><i>مشفّر أثناء النقل</i><span>أيوه</span><i>الحذف</i><span>أيوه (بتتشال خلال ٩٠ يوم)</span></div></div>
       <div class="row"><b>المشتريات (لما تتاح)</b><div class="kv"><i>بنجمعه</i><span>أيوه — تأكيد العملية ومعرّف الطلب بس</span><i>بنشاركه</i><span>مع Google Play كمزوّد الدفع بس</span><i>اختياري</i><span>أيوه</span><i>مشفّر أثناء النقل</i><span>أيوه</span><i>الحذف</i><span>سجلات المشتريات بتتحفظ للمدة اللي القانون بيحددها</span></div></div>
-      <div class="row"><b>الموقع</b><div class="kv"><i>بنجمعه</i><span>لأ — الإذن للاكتشاف على أندرويد القديم بس</span><i>بنشاركه</i><span>لأ</span><i>اختياري</i><span>—</span><i>مشفّر أثناء النقل</i><span>—</span><i>الحذف</i><span>مفيش حاجة تتشال</span></div></div>
+      <div class="row"><b>الموقع</b><div class="kv"><i>بنجمعه</i><span>لأ — الإذن للاكتشاف على أندرويد ١٢ وأقدم بس</span><i>بنشاركه</i><span>لأ</span><i>اختياري</i><span>—</span><i>مشفّر أثناء النقل</i><span>—</span><i>الحذف</i><span>مفيش حاجة تتشال</span></div></div>
       <div class="row"><b>معرّف الإعلانات</b><div class="kv"><i>بنجمعه</i><span>لأ</span><i>بنشاركه</i><span>لأ</span><i>اختياري</i><span>—</span><i>مشفّر أثناء النقل</i><span>—</span><i>الحذف</i><span>—</span></div></div>
     </div>
     <p class="note">مفيش مشاركة مع أي طرف تالت لأغراض إعلانية أو تجارية. Supabase (استضافة قاعدة البيانات وتسجيل الدخول) وGoogle Play (الدفع) بيشتغلوا بالنيابة عننا كمعالجين، مش كجهات بتاخد بياناتك لنفسها.</p>
@@ -266,6 +266,7 @@
       <li><strong>Supabase:</strong> استضافة قاعدة البيانات وتسجيل الدخول. بيانات الحساب واللعب بتتخزن على سيرفراتهم.</li>
       <li><strong>Google Play:</strong> لمعالجة المشتريات والمدفوعات جوّه التطبيق.</li>
       <li><strong>Google وMeta (فيسبوك):</strong> لتسجيل الدخول بس، وبيقروا بيانات الحساب الأساسية اللي بتوافق عليها في شاشة الدخول.</li>
+      <li><strong>Agora:</strong> نقل الصوت في الغرف الصوتية. الصوت بيمر على خدمتهم وقت الكلام بس، ومش بيتسجل عندنا.</li>
       <li><strong>اللاعبين التانيين:</strong> اسمك الظاهر، صورتك، حالتك (أونلاين/أوفلاين)، نتايجك، والهدايا اللي بتبعتها — دي ظاهرة للي بتلعب معاهم في نفس الغرفة أو في قايمة الأصدقاء.</li>
       <li><strong>الجهات القانونية:</strong> بس لو القانون بيلزمنا، أو لحماية حقوقنا وأمان اللاعبين.</li>
     </ul>
@@ -422,7 +423,7 @@
         <li>Room chat messages you send, linked to your player ID and display name, and shown to the other players in the same room.</li>
         <li>Your server profile: player ID and display name, so rooms can show your name to the others.</li>
       </ul>
-      <p class="note">Room chat is not private messaging: everyone in the same room sees it. Voice in voice rooms is passed to the players in the room only while you speak, and is not recorded or stored by us. In online rooms voice goes through our own server — no outside voice provider receives it — and it is not end-to-end encrypted.</p>
+      <p class="note">Room chat is not private messaging: everyone in the same room sees it. Voice in voice rooms is passed to the players in the room only while you speak, and is not recorded or stored by us. Voice in voice rooms is carried by <strong>Agora</strong>, our voice service provider; it is not end-to-end encrypted, and we do not record or store it.</p>
 
       <h3>3.4 Purchases</h3>
       <p>Purchases are processed by <strong>Google Play</strong>, which handles payment. We receive a confirmation, an order ID and a product ID so we can credit your coins or gifts and prevent fraud. <strong>We never see or store your card number or payment details.</strong></p>
@@ -434,7 +435,7 @@
       <ul class="clean">
         <li><strong>Internet and network state:</strong> for sign-in, online play and the store.</li>
         <li><strong>Wi-Fi, nearby devices and Bluetooth:</strong> for local play with people next to you, without internet.</li>
-        <li><strong>Location:</strong> requested only on older Android versions (below 13 for Wi-Fi, below 12 for Bluetooth), because the system requires it for the app to find nearby devices. The app itself never reads your location, never stores it and never uses it for anything else.</li>
+        <li><strong>Location:</strong> a single permission, requested only on Android 12 and below (API 32 or lower), because the system requires it for the app to find nearby Wi-Fi and Bluetooth devices. The app itself never reads your location, never stores it and never uses it for anything else.</li>
         <li><strong>Microphone:</strong> only if you join a voice room and hold to talk yourself.</li>
         <li><strong>Vibration:</strong> for game feedback.</li>
       </ul>
@@ -454,11 +455,11 @@
         <div class="row"><b>Account IDs</b><div class="kv"><i>Collected</i><span>Yes (Google ID, Facebook ID or player ID)</span><i>Shared</i><span>No</span><i>Optional</i><span>Yes</span><i>Encrypted in transit</i><span>Yes</span><i>Deletion</i><span>Yes</span></div></div>
         <div class="row"><b>Profile picture</b><div class="kv"><i>Collected</i><span>Yes, only if you upload one yourself</span><i>Shared</i><span>No</span><i>Optional</i><span>Yes</span><i>Encrypted in transit</i><span>Yes</span><i>Deletion</i><span>Yes</span></div></div>
         <div class="row"><b>Room chat messages</b><div class="kv"><i>Collected</i><span>Yes, if you write in a room chat</span><i>Shared</i><span>No — only the players in the same room see them</span><i>Optional</i><span>Yes — you never have to write</span><i>Encrypted in transit</i><span>Yes</span><i>Deletion</i><span>Yes (within 30 days)</span></div></div>
-        <div class="row"><b>Voice in voice rooms</b><div class="kv"><i>Collected</i><span>Passed through only while you speak</span><i>Shared</i><span>No — it reaches the players in the same room</span><i>Optional</i><span>Yes — the microphone is yours to use</span><i>Encrypted in transit</i><span>No — voice is not end-to-end encrypted</span><i>Deletion</i><span>Not stored at all</span></div></div>
+        <div class="row"><b>Voice in voice rooms</b><div class="kv"><i>Collected</i><span>Passed through only while you speak</span><i>Shared</i><span>No — carried by Agora as our service provider</span><i>Optional</i><span>Yes — the microphone is yours to use</span><i>Encrypted in transit</i><span>No — voice is not end-to-end encrypted</span><i>Deletion</i><span>Not stored at all</span></div></div>
         <div class="row"><b>Gameplay activity</b><div class="kv"><i>Collected</i><span>Yes (results, coins, gifts, friends)</span><i>Shared</i><span>No</span><i>Optional</i><span>No</span><i>Encrypted in transit</i><span>Yes</span><i>Deletion</i><span>Yes</span></div></div>
         <div class="row"><b>Device and crash data</b><div class="kv"><i>Collected</i><span>Yes (device model, Android and app version, IP, crash logs)</span><i>Shared</i><span>No</span><i>Optional</i><span>No</span><i>Encrypted in transit</i><span>Yes</span><i>Deletion</i><span>Yes (removed within 90 days)</span></div></div>
         <div class="row"><b>Purchases (when they go live)</b><div class="kv"><i>Collected</i><span>Yes — only the confirmation and order ID</span><i>Shared</i><span>Only with Google Play as the payment processor</span><i>Optional</i><span>Yes</span><i>Encrypted in transit</i><span>Yes</span><i>Deletion</i><span>Purchase records are kept as long as the law requires</span></div></div>
-        <div class="row"><b>Location</b><div class="kv"><i>Collected</i><span>No — the permission is for device discovery on older Android only</span><i>Shared</i><span>No</span><i>Optional</i><span>—</span><i>Encrypted in transit</i><span>—</span><i>Deletion</i><span>Nothing to delete</span></div></div>
+        <div class="row"><b>Location</b><div class="kv"><i>Collected</i><span>No — the permission is for discovery on Android 12 and below only</span><i>Shared</i><span>No</span><i>Optional</i><span>—</span><i>Encrypted in transit</i><span>—</span><i>Deletion</i><span>Nothing to delete</span></div></div>
         <div class="row"><b>Advertising ID</b><div class="kv"><i>Collected</i><span>No</span><i>Shared</i><span>No</span><i>Optional</i><span>—</span><i>Encrypted in transit</i><span>—</span><i>Deletion</i><span>—</span></div></div>
       </div>
       <p class="note">Nothing is shared with any third party for advertising or commercial purposes. Supabase (database hosting and sign-in) and Google Play (payments) work on our behalf as processors, not as parties that take your data for themselves.</p>
@@ -485,6 +486,7 @@
         <li><strong>Supabase:</strong> database hosting and authentication. Account and gameplay data are stored on their servers.</li>
         <li><strong>Google Play:</strong> to process in-app purchases and payments.</li>
         <li><strong>Google and Meta (Facebook):</strong> for sign-in only; they receive the basic account data you approve on the sign-in screen.</li>
+        <li><strong>Agora:</strong> carries voice in voice rooms. Audio passes through their service only while you speak, and we do not record it.</li>
         <li><strong>Other players:</strong> your display name, photo, online status, results and the gifts you send are visible to players in your room and to your friends.</li>
         <li><strong>Authorities:</strong> only where the law requires it, or to protect our rights and the safety of players.</li>
       </ul>
